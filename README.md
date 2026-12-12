@@ -30,5 +30,6 @@ all of them are wips so sowwi if they look bad
 
 <br>
 
-<div align="center">
+<img width="1600" height="120" alt="Adsız Tasarım (8)" src="https://github.com/user-attachments/assets/ceb410de-6607-4e9f-a5ae-339f12f51308" />
+
 
