@@ -1,5 +1,12 @@
 <div align="center">
 
+<img width="1600" height="120" alt="Adsız Tasarım (7)" src="https://github.com/user-attachments/assets/c95d75c5-ad47-4054-90c7-4cf826cf1d3f" />
+
+
+<br>
+
+<br>
+
 <br>
 
 <br>
