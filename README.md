@@ -26,6 +26,10 @@ all of them are wips so sowwi if they look bad
 
 <br>
 
+<img width="99" height="56" alt="bunni" src="https://github.com/user-attachments/assets/30b167cf-2097-4666-8323-f6dba421dee8" />
+
+<br>
+
 <br>
 
 <br>
