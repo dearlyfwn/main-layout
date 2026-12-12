@@ -22,7 +22,7 @@
 
 <br>
 
-all of them are wips so sowwi if they look bad
+all of them are wips so sowwi if they look bad   ૮₍ ˃̵͈᷄ . ˂̵͈᷅ ₎ა
 
 <br>
 
