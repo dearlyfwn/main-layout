@@ -4,7 +4,8 @@
 
 <br>
 
-<img width="640" height="538" alt="MY GITHUB LAYOUT BBY ASHLEY" src="https://github.com/user-attachments/assets/bfd49daf-d567-44d4-ac07-a68db7495fd6" />
+<img width="640" height="538" alt="Adsız Tasarım (1)" src="https://github.com/user-attachments/assets/e18c2432-d59d-4298-b918-65e4153eb99a" />
+
 
 <br>
 
