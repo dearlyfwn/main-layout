@@ -16,7 +16,7 @@
 
 <br>
 
-[straw ♡ ](https://angelsdiaryuwu.straw.page)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[prns ♡ ](https://prns.cc/xnfur)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[straw 2 ♡ ]( https://dearlyfwn.straw.page)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[tree ♡ ](https://colormytree.me/2026/01M9NHCW25NG0A295RCZH38ZFA)
+<sub>[straw ♡ ](https://angelsdiaryuwu.straw.page)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[prns ♡ ](https://prns.cc/xnfur)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[straw 2 ♡ ]( https://dearlyfwn.straw.page)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[tree ♡ ](https://colormytree.me/2026/01M9NHCW25NG0A295RCZH38ZFA)
 
 <br>
 
