@@ -1,16 +1,17 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**dearlyfwn/dearlyfwn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="640" height="538" alt="MY GITHUB LAYOUT BBY ASHLEY" src="https://github.com/user-attachments/assets/bfd49daf-d567-44d4-ac07-a68db7495fd6" />
+
+<br>
+
+[straw ♡ ](https://angelsdiaryuwu.straw.page)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[prns ♡ ](https://prns.cc/xnfur)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[straw 2 ♡ ]( https://dearlyfwn.straw.page)
+
+<br>
+
+<br>
+
+<br>
