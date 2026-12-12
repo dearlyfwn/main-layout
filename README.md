@@ -8,7 +8,7 @@
 
 <br>
 
-[straw ♡ ](https://angelsdiaryuwu.straw.page)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[prns ♡ ](https://prns.cc/xnfur)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[straw 2 ♡ ]( https://dearlyfwn.straw.page)
+[straw ♡ ](https://angelsdiaryuwu.straw.page)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[prns ♡ ](https://prns.cc/xnfur)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[straw 2 ♡ ]( https://dearlyfwn.straw.page)
 
 <br>
 
